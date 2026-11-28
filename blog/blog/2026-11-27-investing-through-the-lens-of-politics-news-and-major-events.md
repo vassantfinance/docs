@@ -2,7 +2,7 @@
 slug: investing-through-the-lens-of-politics-news-and-major-events
 title: Investing Through the Lens of Politics, News, & Major Events
 authors: [miles]
-tags: [Investing, Politics, Market Analysis, Fintech]
+tags: [Investing, Politics, Market Analysis, Financial Literacy, Fintech]
 ---
 
 There is an underdiscussed anxiety that drives emotion, assumptions, and poorly conceived actions by retail investors. The anxiousness is not borne out by tangible shifts in the market, fundamental changes in economic structures, or the results extending from a highly anticipated earnings call. This worry is derived from the results of political elections.
@@ -83,4 +83,46 @@ Analyzing the capital intensity ratio with a company's [asset turnover ratio](ht
 
 # Free Cash Flow Conversion Rate
 
-When companies achieve their earnings, what happens next can set the stage for a clear, healthy long term financial outlook. This concept is [free cash flow conversion](https://www.investopedia.com/terms/f/freecashflow.asp) which is a ratio that shows the "proportion of earnings available for reinvestment, debt repayment, or
+When companies achieve their earnings, what happens next can set the stage for a clear, healthy long term financial outlook. This concept is [free cash flow conversion](https://www.investopedia.com/terms/f/freecashflow.asp) which is a ratio that shows the "proportion of earnings available for reinvestment, debt repayment, or shareholder returns after covering capital expenditures and investments in working capital." To find the ratio, free cash flow (Cash from Operations – Capital Expenditures) is divided by EBITDA and multiplied by 100. A free cash flow conversion rate of 80% or more bodes well for business prospects and addressing critical financial priorities.
+
+# Earnings and Revenue Predictability
+
+A company's earnings and revenue predictability is an indicator with straightforward metrics. Typically this indicator will take loss years, revenue decline years, and recurring revenue share into account. 9 out of 10 years of profitability is a target metric to help identify loss years while general high and rising subscriptions, contracts, or repeat buyers bolster recurring revenue share.
+
+# Share Count Discipline
+
+A company's share count is another important quantitative metric to follow. When companies initiate an [IPO](https://www.investopedia.com/terms/i/ipo.asp), a certain number of shares are distributed as common stock to shareholders. Institutions, company insiders, and regular retail investors purchase these shares and, in turn, their slice of the company. That slice is how much they own. If 10,000 shares are issued and a retail investor buys 100 shares, that translates to a 1% ownership stake.
+
+But if after a few years that same company issues an additional 10,000 shares, the ownership stake of the investor who purchased 100 shares is cut in half ([dilution](https://www.investopedia.com/terms/d/dilution.asp)).
+
+Decreasing share counts indicate a business is less focused on funding operations through capital infusions from additional stock issuance and is instead prioritizing EPS growth and future capital attraction.
+
+However, it is important to note that buybacks are not always a reliable indicator for overall company strength. Companies like Bed Bath & Beyond and Hertz used buybacks from private equity financing to repurchase shares rather than tend to root cause challenges that contributed to their respective bankruptcies.
+
+Monitoring diluted share count change, net buyback yield, and buyback timing metrics can help investors delineate between the warning signs of buybacks and the advantage of increasing share prices or demand.
+
+# Economic Moat
+
+Quantitative indicators are vital to long term company analysis, but investors would be remiss to dismiss some of the qualitative, non performance related indicators that might have an outsized impact.
+
+A company's [Economic Moat](https://www.investopedia.com/terms/e/economicmoat.asp) is an advantage it holds over competitors. Moats could arrive in the form of brand recognition, critical patents, regulatory advantages, or other dominant industry footholds.
+
+Moats signal strong customer relationships, resilient supplier networks, and a sustained outlook for future, positive business prospects.
+
+Companies like Microsoft maintain healthy economic moats with due to the high switching cost of transitioning a workforce away from popular products within the Microsoft Suite.
+
+# Our Multi-Decade, Multi-Company, Comparative Performance Analysis
+
+Often missing from the analysis of concepts like market volatility as an outcome of elections, news, and events is research that provides a comprehensive picture of how the commonly cited indicators and metrics previously referenced are impacting performance over a prolonged period. As expected, the results are a testament to the guidance serious professionals and institutions have repeated for decades.
+
+To demonstrate, Vassant conducted an analysis of two different groups of companies in different timeframes. The first group consisted of a group of 3, Costco (COST), Amazon (AMZN), and Berkshire Hathaway (BRK.B), analyzed between 2000 and 2026. The second group consisted of 85 top companies in the S&P 500.
+
+We tested each of our 20 indicators with the first group of companies to determine if there was low, medium, or high alignment with the indicators. High alignment is considered to be 80% or more. Costco achieved 92.5% alignment; Berkshire achieved 90% alignment; and Amazon achieved 77.5% alignment, just under the high alignment threshold.
+
+Since 2000, the S&P 500 generated an average 6.2% compound average growth rate (CAGR). Over the same period, Costco, Berkshire, and Amazon achieved a CAGR of 14.2%, 10.8%, and 16.9%, respectively. Each highly aligned stock beat the S&P 500.
+
+Next, we tested our 20 indicators on the group of 85 companies spanning a 2012-2025 timeframe. The S&P 500 over that period grew at 14.9%.
+
+16 companies scored an alignment above 80%. 9 of those companies (56%) beat the S&P.
+
+There is a heuristic that says "if you do not know how to invest or where to start, just put your money in the S&P 500 and sit back." Clearly, there is a point to that guidance. The S&P is always a reliable ETF. But if investors want to chart their own course with diligent strategy and confidence, utilizing key indicators as a strong foundation, there are data signals which have charted that path.
