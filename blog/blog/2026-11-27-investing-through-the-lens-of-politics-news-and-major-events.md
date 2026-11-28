@@ -50,7 +50,7 @@ Nevertheless, investors can be comforted that the observation made by Chisolm is
 These data dispel the idea that retail investors should put much effort into pivoting their portfolios in advance or because of election outcomes.
 
 Warren Buffett wisely warns that "You will continue to suffer if you have an emotional reaction to everything that is said to you. True power is sitting back and observing things with magic. True power is restraint. If words control you that means everyone else can control you. Breathe and allow things to pass."
-
+{/* truncate */}
 # Major News & Events
 
 Aside from politics, any given year, month, or week will feature a major headline that induces sharp, short-term selling or buying from investors.
