@@ -2,7 +2,7 @@
 slug: investing-through-the-lens-of-politics-news-and-major-events
 title: Investing Through the Lens of Politics, News, & Major Events
 authors: [miles]
-tags: [Investing, Politics, Market Analysis, Financial Literacy, Fintech]
+tags: [Investing, Politics, Market Analysis, Fintech]
 ---
 
 There is an underdiscussed anxiety that drives emotion, assumptions, and poorly conceived actions by retail investors. The anxiousness is not borne out by tangible shifts in the market, fundamental changes in economic structures, or the results extending from a highly anticipated earnings call. This worry is derived from the results of political elections.
@@ -33,27 +33,31 @@ Looking back on almost 100 years of stock market data, a clear conclusion can be
 
 As evidenced by the chart with data pulled from [Morningstar](https://www.morningstar.com/), election year Novembers generate an approximate 3% median return one month later while non election year Novembers yield an approximate 2% median return.
 
+![US stock returns have been higher in election-year Novembers — 1-month US market return in November, 1926–2024](/img/blog/election-year-november-returns.png)
+
 The difference is negligible.
 
 Looking at a longer window and horizon (1950-present), the first year after a presidential election generated an average 8.3% return, midterms generated 4.9%, the year after midterms generated 14.5%, and the year before the next presidential election stood at 9.1%.
 
 Most of the volatility can be seen in midterm years which tracks with the anxiety-driven decision-making we see from investors across the political spectrum. But the performance is not justifying those concerns.
 
-The widely-accepted explanation is that investors settle into the new normal when confronted with reality. Uncertainty is eased by the results and, consequently, the new set of expectations. The pre-conceived notions previously highlighted do not disappear. If they did, the pattern of anxiety would likewise flutter and the markets would be less volatile. Instead, something else happens in conjunction: acceptance, preparation, and normal trading behavior.
+The widely-accepted explanation is that investors settle into the new normal when confronted with reality. Uncertainty is eased by the results and, consequently, the new set of expectations. The pre-conceived notions previously highlighted do not disappear. If they did, the pattern of anxiety would likewise flutter and the markets would be less volatile. Instead, something else happens in conjunction: Acceptance, preparation, and normal trading behavior.
 
 Denise Chisolm, director of quantitative market strategy at [Fidelity](https://www.fidelity.com/), offered analysis, stating "Markets don't necessarily respond to voting results. However, they have tended to respond to improvement in economic policy clarity. Things rarely get to 'clear.' They just get to 'less unclear,' and that is usually enough for investors."
 
 The most predictable form of policy clarity stems from a divided government. Regardless of what voters' opinions on any given president's policy priorities may be, it can be adequately predicted that those policy priorities will not change drastically due to political gridlock. Tax policy is likely to remain stationary. Fed decision-making remains constant, not responding drastically one way or another. Trade policy, while usually tracking with the former policies mentioned, could face the slight possibility of adjustment with the upcoming Congress.
 
-Nevertheless, investors can be comforted that the observation made by Chisolm is bolstered by another important finding: investors prefer gridlock, and gridlock produces healthy returns. According to a [CNBC analysis](https://www.cnbc.com/), "Across 10 midterm and five presidential elections that left no single party in charge, the S&P 500 rose an average 15% after one year. One-year returns were positive in 14 out of 15 cases." The year after for single party election winner years produced an 11.5% average return.
+Nevertheless, investors can be comforted that the observation made by Chisolm is bolstered by another important finding: Investors prefer gridlock, and gridlock produces healthy returns. According to a [CNBC analysis](https://www.cnbc.com/), "Across 10 midterm and five presidential elections that left no single party in charge, the S&P 500 rose an average 15% after one year. One-year returns were positive in 14 out of 15 cases." The year after for single party election winner years produced an 11.5% average return.
 
 These data dispel the idea that retail investors should put much effort into pivoting their portfolios in advance or because of election outcomes.
 
 Warren Buffett wisely warns that "You will continue to suffer if you have an emotional reaction to everything that is said to you. True power is sitting back and observing things with magic. True power is restraint. If words control you that means everyone else can control you. Breathe and allow things to pass."
-{/* truncate */}
+
 # Major News & Events
 
 Aside from politics, any given year, month, or week will feature a major headline that induces sharp, short-term selling or buying from investors.
+
+![10 worst S&P 500 one-day declines from 1981 to 2025 and annualized returns 1, 3, and 5 years afterward](/img/blog/sp500-worst-one-day-declines.png)
 
 This chart shows the 10 worst day declines in the S&P going back to 1981, and in all but one of these instances, the index recovered after a year.
 
@@ -105,11 +109,11 @@ Monitoring diluted share count change, net buyback yield, and buyback timing met
 
 Quantitative indicators are vital to long term company analysis, but investors would be remiss to dismiss some of the qualitative, non performance related indicators that might have an outsized impact.
 
-A company's [Economic Moat](https://www.investopedia.com/terms/e/economicmoat.asp) is an advantage it holds over competitors. Moats could arrive in the form of brand recognition, critical patents, regulatory advantages, or other dominant industry footholds.
+A company's [economic moat](https://www.investopedia.com/terms/e/economicmoat.asp) is an advantage it holds over competitors. Moats could arrive in the form of brand recognition, critical patents, regulatory advantages, or other dominant industry footholds.
 
 Moats signal strong customer relationships, resilient supplier networks, and a sustained outlook for future, positive business prospects.
 
-Companies like Microsoft maintain healthy economic moats with due to the high switching cost of transitioning a workforce away from popular products within the Microsoft Suite.
+Companies like Microsoft maintain healthy economic moats due to the high switching cost of transitioning a workforce away from popular products within the Microsoft 365 suite.
 
 # Our Multi-Decade, Multi-Company, Comparative Performance Analysis
 
@@ -125,4 +129,4 @@ Next, we tested our 20 indicators on the group of 85 companies spanning a 2012-2
 
 16 companies scored an alignment above 80%. 9 of those companies (56%) beat the S&P.
 
-There is a heuristic that says "if you do not know how to invest or where to start, just put your money in the S&P 500 and sit back." Clearly, there is a point to that guidance. The S&P is always a reliable ETF. But if investors want to chart their own course with diligent strategy and confidence, utilizing key indicators as a strong foundation, there are data signals which have charted that path.
+There is a heuristic that says "if you do not know how to invest or where to start, place your money in the S&P 500 and sit back." Clearly, there is a point to that guidance. The S&P is always a reliable ETF. But if investors want to chart their own course with diligent strategy and confidence, utilizing key indicators as a strong foundation, there are data signals which have charted that path.
