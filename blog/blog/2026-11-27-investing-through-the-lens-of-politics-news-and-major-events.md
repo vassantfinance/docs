@@ -2,6 +2,7 @@
 slug: investing-through-the-lens-of-politics-news-and-major-events
 title: Investing Through the Lens of Politics, News, & Major Events
 authors: [miles]
+image: ./thumbnails/Gemini_Generated_Image_vf4rw1vf4rw1vf4r.jpg
 tags: [Investing, Politics, Market Analysis, Fintech]
 ---
 
