@@ -33,7 +33,7 @@ Looking back on almost 100 years of stock market data, a clear conclusion can be
 
 As evidenced by the chart with data pulled from [Morningstar](https://www.morningstar.com/), election year Novembers generate an approximate 3% median return one month later while non election year Novembers yield an approximate 2% median return.
 
-![US stock returns have been higher in election-year Novembers — 1-month US market return in November, 1926–2024](/img/blog/election-year-november-returns.png)
+(https://raw.githubusercontent.com/vassantfinance/docs/main/blog/blog/Assets%20and%20Pictures/112926/Election%20Novembers%20chart%401x.png)
 
 The difference is negligible.
 
@@ -57,7 +57,7 @@ Warren Buffett wisely warns that "You will continue to suffer if you have an emo
 
 Aside from politics, any given year, month, or week will feature a major headline that induces sharp, short-term selling or buying from investors.
 
-![10 worst S&P 500 one-day declines from 1981 to 2025 and annualized returns 1, 3, and 5 years afterward](/img/blog/sp500-worst-one-day-declines.png)
+![10 worst S&P 500 one-day declines from 1981 to 2025](https://raw.githubusercontent.com/vassantfinance/docs/main/blog/blog/Assets%20and%20Pictures/112926/10%20worst%20one-day%20declines%20table%401x.png)
 
 This chart shows the 10 worst day declines in the S&P going back to 1981, and in all but one of these instances, the index recovered after a year.
 
