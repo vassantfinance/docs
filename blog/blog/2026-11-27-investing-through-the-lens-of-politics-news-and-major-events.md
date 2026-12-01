@@ -33,7 +33,7 @@ Looking back on almost 100 years of stock market data, a clear conclusion can be
 
 As evidenced by the chart with data pulled from [Morningstar](https://www.morningstar.com/), election year Novembers generate an approximate 3% median return one month later while non election year Novembers yield an approximate 2% median return.
 
-(https://raw.githubusercontent.com/vassantfinance/docs/main/blog/blog/Assets%20and%20Pictures/112926/Election%20Novembers%20chart%401x.png)
+![US stock returns have been higher in election-year Novembers](https://raw.githubusercontent.com/vassantfinance/docs/main/blog/blog/Assets%20and%20Pictures/112926/Election%20Novembers%20chart%401x.png)
 
 The difference is negligible.
 
