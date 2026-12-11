@@ -220,7 +220,7 @@ const config: Config = {
           target: '_self',
         },
         {
-          href: 'https://vassantfinance.com/about.html',
+          href: 'https://vassantfinance.com/about',
           label: 'About',
           position: 'left',
           target: '_self',
@@ -236,7 +236,7 @@ const config: Config = {
         },
         { to: '/blog', label: 'Blog', position: 'left' },
         {
-          href: 'https://vassantfinance.com/contact.html',
+          href: 'https://vassantfinance.com/contact',
           label: 'Contact',
           position: 'left',
           target: '_self',
@@ -270,7 +270,7 @@ const config: Config = {
             { label: 'Main site', href: 'https://vassantfinance.com', target: '_self' },
             {
               label: 'Contact',
-              href: 'https://vassantfinance.com/contact.html',
+              href: 'https://vassantfinance.com/contact',
               target: '_self',
             },
           ],
