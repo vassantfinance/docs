@@ -28,13 +28,11 @@ export function writeConsent(value: ConsentValue): void {
   document.cookie = `${COOKIE}=${value}; Path=/; Max-Age=${MAX_AGE}; SameSite=Lax${domain}${secure}`;
 }
 
-/** Tell gtag about a consent change (Consent Mode v2). */
+/**
+ * Tell gtag about a consent change (Consent Mode v2). Analytics only: the
+ * banner only asks about analytics, so Google's ad consent stays denied.
+ */
 export function updateGtagConsent(value: ConsentValue): void {
   const gtag = (window as unknown as {gtag?: (...args: unknown[]) => void}).gtag;
-  gtag?.('consent', 'update', {
-    ad_storage: value,
-    ad_user_data: value,
-    ad_personalization: value,
-    analytics_storage: value,
-  });
+  gtag?.('consent', 'update', {analytics_storage: value});
 }
