@@ -201,16 +201,16 @@
   box-shadow: 0 8px 30px rgba(229, 36, 127, 0.1);
 }
 
-/* --- Mobile nav — matched to the marketing drawer -------------------------
-   Marketing: 60px bar, logo left, hamburger right, no CTAs in the bar; drawer
-   is a 75vw/300px white panel with centred 1.05rem links divided by
-   hairlines, then Log in / Sign up pills. Docusaurus ships an 83vw
-   translucent panel with a duplicate logo, a left hamburger and left-aligned
-   links, so realign the whole thing.
+/* --- Mobile nav — matched to the marketing header and drawer ------------
+   Marketing: 60px bar with the hamburger left of the logo, and Try the demo,
+   Log in and Sign up kept in the bar on the right. The drawer is a
+   75vw/300px white panel with centred 1.05rem links divided by hairlines.
+   Docusaurus ships an 83vw translucent panel with a duplicate logo and
+   left-aligned links, and hides every bar item, so realign the whole thing.
 
-   Note the breakpoints differ by necessity: Docusaurus collapses at 996px
+   Note the breakpoints differ slightly: Docusaurus collapses at 996px
    because the docs sidebar folds into this drawer, while marketing collapses
-   at 900px. Forcing them to agree would strand doc navigation between the
+   at 1000px. Forcing them to agree would strand doc navigation between the
    two widths. */
 
 /* Infima's default is 83vw. */
@@ -219,13 +219,31 @@
 }
 
 @media (max-width: 996px) {
-  /* Logo left, hamburger pinned right, CTAs out — as on marketing. */
+  /* Hamburger, logo, then the actions on the right, as on marketing. The
+     bar already pads the sides; the inner padding doubles it, which phones
+     can't spare with three actions in the row. */
   .navbar__inner {
     position: relative;
+    padding: 0;
   }
 
-  .navbar__items--right {
-    display: none;
+  .navbar__brand {
+    margin-right: 0;
+  }
+
+  /* Infima hides every bar item at this width. Marketing keeps its actions,
+     1rem apart. */
+  .navbar__items--right > .navbar__item {
+    display: inline-block;
+  }
+
+  .navbar__items--right > .navbar-demo {
+    display: inline-flex;
+  }
+
+  .navbar-demo,
+  .navbar-login {
+    margin-right: 1rem;
   }
 
   /* backdrop-filter makes .navbar the containing block for its fixed
@@ -269,13 +287,13 @@
   }
 
   /* Marketing's .nav-toggle: three 20px bars in a 36x32 button that morph
-     into an X while open. It's the drawer's only close control. */
+     into an X while open. It's the drawer's only close control, so it sits
+     above the drawer that slides in over it. The negative margin lines the
+     bars up with the page edge rather than the button's padding. */
   .navbar__toggle {
-    position: absolute;
-    right: var(--ifm-navbar-padding-horizontal);
-    top: 50%;
-    transform: translateY(-50%);
-    margin: 0;
+    position: relative;
+    z-index: 1;
+    margin: 0 0.5rem 0 -0.5rem;
     padding: 0.5rem;
     display: flex;
     flex-direction: column;
@@ -392,36 +410,20 @@
     color: var(--ifm-navbar-link-hover-color);
   }
 
-  /* Marketing's `.nav-links-cta`: Log in / Sign up close the drawer as two
-     full-width pills, with no divider rows of their own. */
+  /* Log in and Sign up stay in the bar, so the drawer's copies would be
+     duplicates. Try the demo only moves in here below 500px. */
   .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-login),
-  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-signup) {
-    align-self: stretch;
-    margin-top: 0.75rem;
+  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-signup),
+  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-demo) {
+    display: none;
+  }
+
+  /* Contact is the last row showing, so it drops its hairline, as on
+     marketing. */
+  .navbar-sidebar__item:first-child
+    > .menu__list
+    > .menu__list-item:has(+ .menu__list-item > .navbar-demo) {
     border-bottom: none;
-  }
-
-  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-login) {
-    margin-top: 1.5rem;
-  }
-
-  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link.navbar-login,
-  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link.navbar-signup {
-    margin: 0;
-    padding: 0.85rem 1rem;
-    font-weight: 700;
-    text-align: center;
-    color: #fff;
-    background: #ff2ac3;
-    border-radius: 9999px;
-    box-shadow: none;
-    transform: none;
-  }
-
-  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link.navbar-login {
-    color: #ff2ac3;
-    background: transparent;
-    border: 1px solid #ff2ac3;
   }
 
   /* In the drawer Try the demo is a row under Contact, as on marketing's
@@ -448,6 +450,49 @@
   :root {
     --ifm-navbar-height: 60px;
     --ifm-navbar-padding-horizontal: 1.25rem;
+  }
+}
+
+/* The bar needs ~490px with Try the demo in it, so below that it moves into
+   the drawer and Log in and Sign up keep the bar, as on marketing. */
+@media (max-width: 500px) {
+  .navbar__items--right > .navbar-demo {
+    display: none;
+  }
+
+  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item:has(> .navbar-demo) {
+    display: list-item;
+    border-bottom: none;
+  }
+
+  .navbar-sidebar__item:first-child
+    > .menu__list
+    > .menu__list-item:has(+ .menu__list-item > .navbar-demo) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  [data-theme='dark']
+    .navbar-sidebar__item:first-child
+    > .menu__list
+    > .menu__list-item:has(+ .menu__list-item > .navbar-demo) {
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* Narrow phones: shrink the logo and Sign up pill so the bar still fits at
+   320px, as on marketing. */
+@media (max-width: 400px) {
+  .navbar__logo,
+  .navbar__logo img {
+    height: 20px;
+  }
+
+  .navbar-login {
+    margin-right: 0.75rem;
+  }
+
+  .navbar-signup {
+    padding: 0.5rem 1rem;
   }
 }
 
