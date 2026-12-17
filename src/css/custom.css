@@ -424,14 +424,19 @@
     border: 1px solid #ff2ac3;
   }
 
-  /* In the drawer Try the demo is a plain row under Contact, as on marketing's
-     phone drawer, so it drops the header's icon and spacing. */
-  .navbar-sidebar .menu__link.navbar-demo {
+  /* In the drawer Try the demo is a row under Contact, as on marketing's
+     phone drawer, keeping the play icon beside the label. Matched to the row
+     rule above so it outranks that rule's display: block. */
+  .navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link.navbar-demo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
     margin: 0;
   }
 
   .navbar-sidebar .menu__link.navbar-demo::before {
-    display: none;
+    width: 18px;
+    height: 18px;
   }
 
   .navbar-sidebar .menu__link svg[class*='iconExternalLink'] {
