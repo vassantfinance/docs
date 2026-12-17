@@ -241,6 +241,16 @@ const config: Config = {
           position: 'left',
           target: '_self',
         },
+        // Opens straight into a two-hour sample account, no form first.
+        // nofollow so crawlers don't start demos of their own.
+        {
+          href: 'https://app.vassantfinance.com/demo',
+          label: 'Try the demo',
+          position: 'right',
+          className: 'navbar-demo',
+          target: '_self',
+          rel: 'nofollow',
+        },
         {
           href: 'https://app.vassantfinance.com/sign-in',
           label: 'Log in',
