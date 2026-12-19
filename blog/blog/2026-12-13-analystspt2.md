@@ -8,7 +8,7 @@ tags: [Investing, Wall Street]
 
 Hey investor 👋
 
-Welcome back to the Vassant Substack.
+Welcome back!
 
 Today we're continuing our discussion of analysts, and why you should take their recommendations with a grain of salt.
 
