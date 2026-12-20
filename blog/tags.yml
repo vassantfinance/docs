@@ -52,3 +52,8 @@ wallstreet:
   label: Wall Street
   permalink: /wall-street
   description: Exploring characteristics of the finance industry, and how they impact investors.
+
+structure:
+  label: Structure
+  permalink: /structure
+  description: How utilizing repeatable frameworks in a disciplined process impacts your investment returns.
